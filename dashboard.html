@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clinipay — Painel operacional</title>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body class="dash-app">
+  <header class="dash-topbar" role="banner">
+    <div class="dash-brand">
+      <span class="dash-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+      </span>
+      <span>Clinipay</span>
+    </div>
+    <div class="dash-top-meta">
+      <span class="dash-pill"><span class="dash-pill-dot" aria-hidden="true"></span> Produção</span>
+      <span>Conciliação em tempo real</span>
+      <div class="dash-user">
+        <span class="dash-clinic-name">Lapidato Odontologia</span>
+        <span class="dash-avatar" aria-hidden="true">FM</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="dash-main" role="main">
+    <header class="dash-section-hd">
+      <p class="dash-eyebrow">Visão financeira</p>
+      <h1>Margem e liquidez com <span>taxas estáveis</span> — terminal integrado ao prontuário</h1>
+      <p class="dash-meta-line">Última sincronização 14:32:08 · Latência média 118&nbsp;ms · Nenhuma divergência pendente</p>
+    </header>
+
+    <div class="dash-card" aria-labelledby="dash-card-title">
+      <div class="dash-col dash-col--left">
+        <div class="dash-rate-hero" id="dash-card-title">
+          <div class="dash-rate-kicker">Taxas a partir de</div>
+          <div class="dash-rate-pct">0,99%</div>
+        </div>
+
+        <div class="dash-rows" role="list">
+          <div class="dash-row" role="listitem">
+            <span class="dash-row-k">Débito</span>
+            <span class="dash-row-v">a partir de 0,99%</span>
+          </div>
+          <div class="dash-row" role="listitem">
+            <span class="dash-row-k">Crédito</span>
+            <span class="dash-row-v">tabela por bandeira</span>
+          </div>
+          <div class="dash-row" role="listitem">
+            <span class="dash-row-k">Pix &amp; boleto</span>
+            <span class="dash-row-v">cobrança sob uso</span>
+          </div>
+          <div class="dash-row" role="listitem">
+            <span class="dash-row-k">Terminal</span>
+            <span class="dash-row-v">sem custo fixo*</span>
+          </div>
+        </div>
+
+        <div class="dash-note">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+          <span>Condições explícitas no contrato. Sem taxas ocultas em liquidação.</span>
+        </div>
+
+        <button type="button" class="dash-btn-primary">
+          Abrir conciliação do dia
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12,5 19,12 12,19"/></svg>
+        </button>
+      </div>
+
+      <div class="dash-col dash-col--right">
+        <div class="dash-r-hd">
+          <div class="dash-lbl">Maquininha</div>
+          <h2 class="dash-r-title">Terminal certificado no mesmo fluxo do financeiro</h2>
+          <p class="dash-r-desc">Pagamentos gravados com status, parcelas e adquirente. Conciliação automática contra o Clinicorp.</p>
+        </div>
+
+        <div class="dash-stage" aria-label="Estado do terminal e integrações">
+          <div class="dash-comp">
+            <div class="dash-terminal" aria-hidden="true">
+              <div class="dash-terminal-body">
+                <div class="dash-terminal-top"></div>
+                <div class="dash-terminal-screen">
+                  <div class="dash-terminal-brand">CLINIPAY</div>
+                  <div class="dash-terminal-amt">R$&nbsp;1.200,00</div>
+                  <div class="dash-terminal-sub">Pix aprovado · TID 884921 · NSU 402918</div>
+                </div>
+                <div class="dash-terminal-keys">
+                  <span class="dash-key"></span><span class="dash-key"></span><span class="dash-key"></span>
+                  <span class="dash-key"></span><span class="dash-key"></span><span class="dash-key"></span>
+                  <span class="dash-key"></span><span class="dash-key"></span><span class="dash-key"></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="dash-chip dash-chip--tl">
+              <span class="dash-chip-dot dash-chip-dot--ok" aria-hidden="true"></span>
+              <div>
+                <div class="dash-chip-t">Transação aprovada</div>
+                <div class="dash-chip-s">R$&nbsp;1.200,00 · Pix · adquirente A</div>
+              </div>
+            </div>
+            <div class="dash-chip dash-chip--rc">
+              <span class="dash-chip-dot dash-chip-dot--sync" aria-hidden="true"></span>
+              <div>
+                <div class="dash-chip-t">Integrado ao Clinicorp</div>
+                <div class="dash-chip-s">Lançamento contábil reconciliado</div>
+              </div>
+            </div>
+            <div class="dash-chip dash-chip--bl">
+              <span class="dash-chip-dot dash-chip-dot--ok" aria-hidden="true"></span>
+              <div>
+                <div class="dash-chip-t">Recebimento confirmado</div>
+                <div class="dash-chip-s">Liquidação D+0 · sem planilha</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="dash-benefits" aria-label="Capacidades operacionais">
+      <article class="dash-benefit">
+        <div class="dash-benefit-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"><polyline points="20,6 9,17 4,12"/></svg>
+        </div>
+        <div>
+          <span class="dash-benefit-t">Conciliação automática</span>
+          <span class="dash-benefit-s">Cada transação fecha com status explícito e vínculo ao paciente.</span>
+        </div>
+      </article>
+      <article class="dash-benefit">
+        <div class="dash-benefit-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"><polyline points="20,6 9,17 4,12"/></svg>
+        </div>
+        <div>
+          <span class="dash-benefit-t">Parcelamento clínico</span>
+          <span class="dash-benefit-s">Até 21x com regras visíveis no orçamento e no recebível.</span>
+        </div>
+      </article>
+      <article class="dash-benefit">
+        <div class="dash-benefit-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"><polyline points="20,6 9,17 4,12"/></svg>
+        </div>
+        <div>
+          <span class="dash-benefit-t">Antecipação controlada</span>
+          <span class="dash-benefit-s">Saldo projetado com bloqueios e trilha de auditoria.</span>
+        </div>
+      </article>
+      <article class="dash-benefit">
+        <div class="dash-benefit-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round"><polyline points="20,6 9,17 4,12"/></svg>
+        </div>
+        <div>
+          <span class="dash-benefit-t">Tarifas por volume</span>
+          <span class="dash-benefit-s">Tabela ajustada ao faturamento declarado da clínica.</span>
+        </div>
+      </article>
+    </section>
+
+    <footer class="dash-foot">
+      <span>* Sujeito a elegibilidade e contrato vigente · IDs de transação fictícios para demonstração.</span>
+      <a href="index.html">Voltar à landing</a>
+    </footer>
+  </main>
+</body>
+</html>

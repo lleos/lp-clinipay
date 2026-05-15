@@ -1,0 +1,391 @@
+/* ═══════════════════════════════════════════════════════════
+   #produto — LP clara: taxas + maquininha PNG, sem fundo escuro
+   (especificidade #produto vence o <style> embutido em index.html)
+═══════════════════════════════════════════════════════════ */
+
+#produto .produto-hd {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+#produto .produto-hd h2 {
+  margin-top: 0;
+}
+
+/* Card único: continuidade branca, borda e sombra leves (padrão LP) */
+#produto .prod-grid {
+  gap: 0;
+  background: var(--white);
+  border: 1px solid var(--ink-100);
+  border-radius: 20px;
+  box-shadow: var(--sh-1);
+  overflow: hidden;
+}
+
+/* Coluna esquerda — mais respiro, hierarquia clara */
+#produto .prod-half.taxas-card {
+  padding: 28px 32px 30px 36px;
+  background: var(--white);
+}
+
+/* #produto .prod-half.right {
+  background: var(--white);
+  padding: 20px 24px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow: visible;
+  position: relative;
+} */
+ #produto .prod-half.right {
+  background: var(--white);
+
+  padding: 28px 32px 30px 48px;
+
+  display: flex;
+  flex-direction: column;
+
+  justify-content: flex-start;
+
+  overflow: visible;
+
+  position: relative;
+
+  border-left: 1px solid #E8E8E8;
+}
+
+#produto .taxas-lbl {
+  margin-bottom: 8px;
+  opacity: 0.92;
+}
+
+#produto .taxas-hero {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  margin-bottom: 18px;
+}
+
+/* “Taxas a partir de” mais discreto que o percentual */
+#produto .taxas-hero-lbl {
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--brand);
+  text-transform: uppercase;
+  letter-spacing: 0.11em;
+  line-height: 1.2;
+  margin-bottom: 12px;
+}
+
+#produto .taxas-hero-pct {
+  font-size: 68px;
+  font-weight: 700;
+  color: var(--brand);
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+
+#produto .taxas-list {
+  gap: 0;
+  margin-bottom: 14px;
+}
+
+#produto .tl-row {
+  padding: 12px 4px;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.045);
+}
+
+#produto .tl-row:last-child {
+  border-bottom: none;
+}
+
+#produto .taxas-note--prod {
+  margin-top: 0;
+  margin-bottom: 32px;
+  padding: 0;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--ink-500);
+  line-height: 1.5;
+}
+
+#produto .taxas-note--prod svg {
+  opacity: 0.5;
+}
+
+#produto .taxas-cta .form-btn {
+  width: 100%;
+  margin-top: 0;
+}
+
+/* Palco: branco puro — sem gradiente escuro, sem multiply que escureça o fundo */
+#produto .maq-stage {
+  position: relative;
+  flex: 1 1 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 360px;
+  margin-top: -40px;
+  overflow: visible;
+  background: var(--white);
+  border-radius: 0;
+  width: 100%;
+}
+
+#produto .maq-stage::before {
+  display: none;
+}
+
+/* #produto .maq-composition {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  min-height: clamp(248px, 32vw, 320px);
+} */
+ #produto .maq-composition {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  flex: 1;
+  height: 100%;
+}
+
+ #produto .maq-img {
+  position: relative;
+  width: 600px;
+  top: 60%;
+  object-fit: contain;
+  z-index: 2;
+  pointer-events: none;
+  user-select: none;
+  filter: drop-shadow(0 24px 40px rgba(0,0,0,.12));
+}
+
+@keyframes maqImgDrift {
+  0%,
+  100% {
+    transform: translateX(-50%) perspective(1100px) rotateY(-2.5deg) rotateX(1deg) translateY(0);
+  }
+  50% {
+    transform: translateX(-50%) perspective(1100px) rotateY(-2.5deg) rotateX(1deg) translateY(-2px);
+  }
+}
+
+#produto .maq-stage:hover .maq-img {
+  filter: drop-shadow(0 18px 34px rgba(0, 0, 0, 0.09));
+}
+
+/* Microcards estáticos — confirmação operacional, sem órbita */
+#produto .maq-composition > .mchip {
+  position: absolute;
+  z-index: 2;
+  background: var(--white);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  border-radius: 9px;
+  padding: 7px 10px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 4px 12px rgba(0, 0, 0, 0.05);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.4s ease;
+}
+
+#produto .maq-composition > .mchip.show {
+  opacity: 1;
+}
+
+#produto .maq-composition > .mchip.mchip-1 {
+  top: 20%;
+  left: 20%;
+  right: auto;
+  bottom: auto;
+}
+
+#produto .maq-composition > .mchip.mchip-2 {
+  top: 50%;
+  right: -4%;
+  left: auto;
+  bottom: auto;
+  transform: translateY(-50%);
+}
+
+#produto .maq-composition > .mchip.mchip-3 {
+  bottom: 16%;
+  left: 8%;
+  top: auto;
+  right: auto;
+}
+
+#produto .maq-composition > .mchip .mchip-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ink-900);
+  letter-spacing: -0.01em;
+}
+
+#produto .maq-composition > .mchip .mchip-sub {
+  font-size: 9.5px;
+  color: var(--ink-500);
+  margin-top: 2px;
+}
+
+#produto .maq-composition > .mchip .mchip-indicator {
+  width: 5px;
+  height: 5px;
+}
+
+/* Benefícios — alinhado à LP, menos ruído */
+#produto .maq-feats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px 24px;
+  margin-top: 18px;
+  padding: 0;
+  border: none;
+}
+
+#produto .mq-feat {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-rows: auto auto;
+  column-gap: 11px;
+  row-gap: 3px;
+  align-items: start;
+  padding: 0;
+  margin: 0;
+  border: none;
+}
+
+#produto .mq-check {
+  grid-row: 1 / span 2;
+  width: 17px;
+  height: 17px;
+  margin-top: 2px;
+  background: rgba(22, 163, 74, 0.08);
+  border: none;
+}
+
+#produto .mq-check svg {
+  width: 8px;
+  height: 8px;
+}
+
+#produto .mq-t {
+  grid-column: 2;
+  grid-row: 1;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink-800);
+  letter-spacing: -0.01em;
+  line-height: 1.35;
+}
+
+#produto .mq-sub {
+  grid-column: 2;
+  grid-row: 2;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--ink-500);
+  line-height: 1.45;
+}
+
+@media (max-width: 960px) {
+  #produto .prod-half.taxas-card,
+  #produto .prod-half.right {
+    padding: 22px 20px 24px;
+  }
+
+  #produto .maq-feats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px 18px;
+    margin-top: 16px;
+  }
+
+  #produto .maq-composition {
+    min-height: clamp(230px, 40vw, 300px);
+  }
+}
+
+@media (max-width: 600px) {
+  #produto .maq-feats {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #produto .maq-img {
+    animation: none;
+    transition: none;
+  }
+}
+/* =========================================
+   COPY — lado direito
+========================================= */
+
+#produto .maq-copy {
+  position: relative;
+  z-index: 3;
+
+  max-width: 520px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+}
+
+.maq-eyebrow {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+
+  color: #ff5a00;
+
+  margin-bottom: 8px;
+}
+
+.maq-title {
+  font-size: 28px;
+  line-height: 1.3;
+  
+  font-weight: 700;
+
+  max-width: 520px;
+
+  margin: 0 0 8px 0;
+  
+}
+
+
+#produto .maq-description {
+  max-width: 420px;
+
+  font-size: 14px;
+  line-height: 1.7;
+
+  color: #6f6f6f;
+
+  margin: 0;
+}
+
+#mc1 {
+  top: 40px;
+  left: 10px;
+}
+
+#mc2 {
+  right: 40px;
+  top: 180px;
+}
+
+#mc3 {
+  left: 0;
+  bottom: 10px;
+}
